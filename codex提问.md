@@ -48,19 +48,3 @@ sed -i 's/^Version:.*/Version: 0.2.6/' debian/control
 ```
 转为纯ros2，不要残留ros1的内容, 只改动ros2的api相关部分
 ```
-
-## 对向车道匹配
-
-````
-车道绘制和车道调试生成
-```
-roslaunch lane_routing_tool lane_routing_tool.launch general_path:=zi-tu-nan-wang
-```
-添加一个rviz的插件，打点匹配到车道点，由当前车道点为圆心，把圆心6m半径包含的车道提取出来，计算那个是最匹配的对向车道，匹配到就显示一个匹配点，如果匹配不到就不显示
-````
-
-## 临时
-
-```
-“孤立端点允许接入”，并处理“远垂足屏蔽近转角”的问题，并且根据“match_fences_”，判断机器人位置到垂足点的线段是否与“match_fences_”存在相交，存在相交则该点不加入匹配点
-```
